@@ -1,0 +1,7 @@
+notebook
+jupyterlab
+ipywidgets
+ipykernel
+ultralytics
+opencv-python
+opencv-contrib-python
